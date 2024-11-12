@@ -1,0 +1,7 @@
+__pycache__/
+*.h5
+*.pb
+venv/
+data/
+*.png
+*.log
